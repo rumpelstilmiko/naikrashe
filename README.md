@@ -108,22 +108,19 @@ src/
 ## Скриншоты
 
 ### Desktop
-## Скриншоты
 
-### Desktop
-
-![Главная](docs/screenshots/home.png)
-![Каталог](docs/screenshots/catalog.png)
-![Страница книги](docs/screenshots/stranica.png)
-![Мои книги](docs/screenshots/moiknigi.png)
-![Дашборд админа](docs/screenshots/statist.png)
-![Выдача и возврат](docs/screenshots/vidacha.png)
+![Главная](doc.screen/home.png)
+![Каталог](doc.screen/catalog.png)
+![Страница книги](doc.screen/stranica.png)
+![Мои книги](doc.screen/moiknigi.png)
+![Дашборд админа](doc.screen/statist.png)
+![Выдача и возврат](doc.screen/vidacha.png)
 
 ### Mobile
 
-![Каталог](docs/screenshots/mob-cat.png)
-![Профиль](docs/screenshots/mob-profile.png)
-![Меню](docs/screenshots/mob-men.png)
+![Каталог](doc.screen/mob-cat.jpeg)
+![Профиль](doc.screen/mob-profile.jpeg)
+![Меню](doc.screen/mob-men.jpeg)
 
 ## Выполненные бонусные задачи
 
