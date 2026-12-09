@@ -108,12 +108,22 @@ src/
 ## Скриншоты
 
 ### Desktop
+## Скриншоты
 
-<!-- Вставьте скриншоты: главная, каталог, страница книги, профиль студента, дашборд админа, выдача -->
+### Desktop
+
+![Главная](docs/screenshots/home.png)
+![Каталог](docs/screenshots/catalog.png)
+![Страница книги](docs/screenshots/stranica.png)
+![Мои книги](docs/screenshots/moiknigi.png)
+![Дашборд админа](docs/screenshots/statist.png)
+![Выдача и возврат](docs/screenshots/vidacha.png)
 
 ### Mobile
 
-<!-- Вставьте мобильные скриншоты -->
+![Каталог](docs/screenshots/mob-cat.png)
+![Профиль](docs/screenshots/mob-profile.png)
+![Меню](docs/screenshots/mob-men.png)
 
 ## Выполненные бонусные задачи
 
