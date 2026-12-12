@@ -1,14 +1,19 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState } from "react";
 
-const THEME_KEY = 'library_theme';
+const THEME_KEY = "library_theme";
 
 export function useTheme() {
-  const [theme, setTheme] = useState(() => localStorage.getItem(THEME_KEY) || 'light');
+  const [theme, setTheme] = useState(
+    () => localStorage.getItem(THEME_KEY) || "dark",
+  );
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
     localStorage.setItem(THEME_KEY, theme);
   }, [theme]);
 
-  return { theme, toggle: () => setTheme((value) => (value === 'light' ? 'dark' : 'light')) };
+  return {
+    theme,
+    toggle: () => setTheme((value) => (value === "light" ? "dark" : "light")),
+  };
 }
